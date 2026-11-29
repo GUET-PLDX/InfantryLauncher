@@ -7,8 +7,8 @@ depends:
 - id: GUET-PLDX/CMD
   ref: b0c8eed1a1b601361b5e1c7e63d5a79064cd4760
 - id: GUET-PLDX/RMMotor
-- id: GUET-PLDX/NavLink
-  ref: 49b30b4c7d24843e45e38f8ff0e8000062d12942
+- id: GUET-PLDX/HostData
+  ref: e330da1e2b46080d9bbb6154201e7434a4aab71a
 === END MANIFEST === */
 // clang-format on
 
@@ -20,7 +20,7 @@ depends:
 #include <cstring>
 
 #include "CMD.hpp"
-#include "HostDataLink.hpp"
+#include "NavLink.hpp"
 #include "Motor.hpp"
 #include "RMMotor.hpp"
 #include "Referee.hpp"
