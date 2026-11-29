@@ -5,10 +5,10 @@
 module_description: No description provided
 depends:
 - id: GUET-PLDX/CMD
-  ref: b0c8eed1a1b601361b5e1c7e63d5a79064cd4760
+  ref: 2ddbb69d82b310cb2ff6d7231209e1023186a83a
 - id: GUET-PLDX/RMMotor
 - id: GUET-PLDX/HostData
-  ref: e330da1e2b46080d9bbb6154201e7434a4aab71a
+  ref: 023fb64e3c003fb2750450f4b8a4020d74462f03
 === END MANIFEST === */
 // clang-format on
 
