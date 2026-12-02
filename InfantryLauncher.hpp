@@ -5,7 +5,7 @@
 module_description: No description provided
 depends:
 - id: GUET-PLDX/CMD
-  ref: be4e1c5cd71a6e35addd92f0c21196bda49d89e8
+  ref: f197ce0b06fdde7dec11a95a15be94633e2c6f47
 - id: GUET-PLDX/RMMotor
 - id: GUET-PLDX/HostData
   ref: f6b05a3a00e8d19f78ce9659ae6f5cf26963aabe
