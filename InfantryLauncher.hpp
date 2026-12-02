@@ -8,7 +8,7 @@ depends:
   ref: 5bebe2117666d95ebddfe7303f6b1448a0d68ae7
 - id: GUET-PLDX/RMMotor
 - id: GUET-PLDX/HostData
-  ref: 9e9dabf214c38891139a9e13db8e9f41b4b073fc
+  ref: 5632eaf1e87d65f3b18f56637e93abb1b21c8b0c
 === END MANIFEST === */
 // clang-format on
 
